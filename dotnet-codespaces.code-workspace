@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"uri": "vscode-remote://codespaces+stunning-palm-tree-pj6545rj74p5f75vg/workspaces/dotnet-codespaces"
+		}
+	],
+	"remoteAuthority": "codespaces+stunning-palm-tree-pj6545rj74p5f75vg",
+	"settings": {
+		"dotnet.defaultSolution": "SampleApp/SampleApp.sln"
+	}
+}
